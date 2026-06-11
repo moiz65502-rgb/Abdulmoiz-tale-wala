@@ -1,0 +1,6 @@
+{
+  "name": "Frontline Battlegrounds",
+  "description": "Tactical third-person survival shooter battlegrounds, custom weapons loader, high performance vehicle customization, and live drop-phase simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
